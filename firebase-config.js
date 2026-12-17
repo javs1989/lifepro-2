@@ -1,12 +1,11 @@
-// Firebase web config for Life pro 2.0.
-// Uses the same Firebase project as Lifepro 1.0. This web config is public by design;
-// access to the data is protected by the Firestore rules (see firestore.rules).
-// Copy the values from Firebase console → Project settings → Your apps → Web app.
+// Firebase web config for Life pro 2.0 (same Firebase project as Lifepro 1.0: lifepro-609ed).
+// This web config is public by design; the data is protected by the Firestore rules (see firestore.rules).
 window.FIREBASE_CONFIG = {
-  apiKey: "PASTE_API_KEY",
-  authDomain: "PASTE_PROJECT_ID.firebaseapp.com",
-  projectId: "PASTE_PROJECT_ID",
-  storageBucket: "PASTE_PROJECT_ID.appspot.com",
-  messagingSenderId: "PASTE_SENDER_ID",
-  appId: "PASTE_APP_ID"
+  apiKey: "AIzaSyC3eBr_nShUnt7z8xqihvkAgpCwB0mQ4HU",
+  authDomain: "lifepro-609ed.firebaseapp.com",
+  projectId: "lifepro-609ed",
+  storageBucket: "lifepro-609ed.firebasestorage.app",
+  messagingSenderId: "894331875378",
+  appId: "1:894331875378:web:daee9f8657dba4c9cecc2b",
+  measurementId: "G-G5JWWN3QY0"
 };
